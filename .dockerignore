@@ -1,0 +1,22 @@
+# Node modules (install inside container instead)
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git files
+.git
+.gitignore
+
+# Environment files (optional, if not needed inside container)
+.env
+
+# Any local files you don't need
+*.md
